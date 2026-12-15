@@ -1,2 +1,4 @@
+
 # Helpdesk-Ticket-API
 RESTful helpdesk ticket management API built with ASP.NET Core, C#, EF Core and SQLite.
+<Project Sdk="Microsoft.NET.Sdk.Web"><PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup><ItemGroup><PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.0"/><PackageReference Include="Swashbuckle.AspNetCore" Version="10.0.1"/></ItemGroup></Project>
